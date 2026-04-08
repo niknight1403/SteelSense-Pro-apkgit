@@ -1,0 +1,22 @@
+
+name: steelsense_pro
+description: Oche SteelSense Pro - Dart scoring with camera detection
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5
+  tflite_flutter: ^0.10.0
+  image: ^4.0.17
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
